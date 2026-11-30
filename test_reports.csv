@@ -1,0 +1,16 @@
+id,description,expected_issue_type
+001,There is a huge hole in the road on White Road.,Pothole
+002,My car almost got damaged because of a pothole on Story Road.,Pothole
+003,The road near my house has a deep hole.,Pothole
+004,Someone spray-painted the wall at the public park.,Graffiti
+005,There is graffiti on a bridge near downtown.,Graffiti
+006,Someone wrote all over the bus stop.,Graffiti
+007,Someone left an old mattress on the sidewalk.,Illegal dumping
+008,There are bags of garbage dumped near the park.,Illegal dumping
+009,Someone left broken furniture on our street.,Illegal dumping
+010,The streetlight outside my house has stopped working.,Streetlight outage
+011,Two streetlights on White Road are not working.,Streetlight outage
+012,The street is really dark because the lights are broken.,Streetlight outage
+013,A car has been parked on our street for three weeks without moving.,Abandoned vehicle
+014,There is an old car with flat tires sitting on the street.,Abandoned vehicle
+015,Someone left a damaged vehicle near the park.,Abandoned vehicle

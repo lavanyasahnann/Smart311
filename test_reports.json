@@ -1,0 +1,77 @@
+[
+  {
+    "id": "001",
+    "description": "There is a huge hole in the road on White Road.",
+    "expected_issue_type": "Pothole"
+  },
+  {
+    "id": "002",
+    "description": "My car almost got damaged because of a pothole on Story Road.",
+    "expected_issue_type": "Pothole"
+  },
+  {
+    "id": "003",
+    "description": "The road near my house has a deep hole.",
+    "expected_issue_type": "Pothole"
+  },
+  {
+    "id": "004",
+    "description": "Someone spray-painted the wall at the public park.",
+    "expected_issue_type": "Graffiti"
+  },
+  {
+    "id": "005",
+    "description": "There is graffiti on a bridge near downtown.",
+    "expected_issue_type": "Graffiti"
+  },
+  {
+    "id": "006",
+    "description": "Someone wrote all over the bus stop.",
+    "expected_issue_type": "Graffiti"
+  },
+  {
+    "id": "007",
+    "description": "Someone left an old mattress on the sidewalk.",
+    "expected_issue_type": "Illegal dumping"
+  },
+  {
+    "id": "008",
+    "description": "There are bags of garbage dumped near the park.",
+    "expected_issue_type": "Illegal dumping"
+  },
+  {
+    "id": "009",
+    "description": "Someone left broken furniture on our street.",
+    "expected_issue_type": "Illegal dumping"
+  },
+  {
+    "id": "010",
+    "description": "The streetlight outside my house has stopped working.",
+    "expected_issue_type": "Streetlight outage"
+  },
+  {
+    "id": "011",
+    "description": "Two streetlights on White Road are not working.",
+    "expected_issue_type": "Streetlight outage"
+  },
+  {
+    "id": "012",
+    "description": "The street is really dark because the lights are broken.",
+    "expected_issue_type": "Streetlight outage"
+  },
+  {
+    "id": "013",
+    "description": "A car has been parked on our street for three weeks without moving.",
+    "expected_issue_type": "Abandoned vehicle"
+  },
+  {
+    "id": "014",
+    "description": "There is an old car with flat tires sitting on the street.",
+    "expected_issue_type": "Abandoned vehicle"
+  },
+  {
+    "id": "015",
+    "description": "Someone left a damaged vehicle near the park.",
+    "expected_issue_type": "Abandoned vehicle"
+  }
+]
