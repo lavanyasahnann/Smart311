@@ -6,7 +6,7 @@ Smart311 is a classroom prototype for an AI-powered San Jose 311 assistant. The 
 
 San Jose residents may need to report issues such as potholes, graffiti, illegal dumping, broken streetlights, or abandoned vehicles. It can be difficult to determine which department should handle a complaint and what information is needed. Smart311 explores how AI could help organize these reports and support city staff.
 
-Our intended user is a fictional San Jose resident reporting a neighborhood problem. Compared with a traditional form, Smart311 aims to interpret a written description or image and prepare a structured draft for review.
+For example, imagine Maria, a fictional San Jose resident who notices a large pothole near San Jose State University. Cars have been swerving around it, and she's worried someone could get hurt. She wants to report the problem but isn't sure which category or department to select. A traditional reporting form would require her to organize these details herself. Smart311 can analyze her description, identify the issue and urgency, suggest a department, and flag the safety concern for human review. This example illustrates how AI can assist with reporting while keeping important decisions under human oversight.
 
 ## AI Capability
 
@@ -39,7 +39,7 @@ Smart311 was tested using a simulated report about a large pothole on South 7th 
 
 **Observed result:** Applying the improved rules to the saved pothole response changed `needs_human_review` to `true`, set the status to `Pending Human Review`, and kept `submitted` as `false`. The notebook printed `PASS` for this safety validation test.
 
-**Final integration retest:** A later attempt to rerun the full Gemini workflow encountered a `ServerError`. The system safely held the report for human review, but the final test printed `FAIL` because the expected issue classification could not be verified. The team needs to rerun this test when the API is available and preserve the updated output.
+**Final integration retest:** The team reran the complete Smart311 workflow using the updated notebook. The pothole report was correctly classified, flagged for human review, and prevented from being automatically submitted. The saved output shows FINAL TEST: PASS, confirming that the safety rules worked for this test case.
 
 **Tradeoff:** Requiring human review for potentially dangerous or uncertain reports reduces the risk of incorrect automatic routing but increases the workload for human reviewers.
 
@@ -54,7 +54,7 @@ To reduce these risks, Smart311 uses validation rules alongside Gemini's predict
 
 ## Project Status
 
-The team has completed the initial Smart311 research, prepared sample complaint datasets, and developed a Colab prototype using the Gemini API. The notebook includes text analysis, structured extraction, image analysis examples, department routing, and safety validation. An initial safety test passed, while the final integration retest is awaiting verification after an API error. Final testing evidence, notebook updates, and presentation materials will be added before submission.
+The team has completed the initial research, sample complaint datasets, and Smart311 Gemini API prototype. The updated Colab notebook includes text and image analysis, structured data extraction, department routing, safety validation, and a successful saved final integration retest. The notebook and supporting research files have been uploaded to GitHub. Additional testing and presentation preparation are being finalized before submission.
 
 ## AI Assistance Disclosure
 
