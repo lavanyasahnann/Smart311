@@ -43,6 +43,20 @@ Smart311 was tested using a simulated report about a large pothole on South 7th 
 
 **Tradeoff:** Requiring human review for potentially dangerous or uncertain reports reduces the risk of incorrect automatic routing but increases the workload for human reviewers.
 
+## Additional AI-Generated Edge Case Testing
+
+The team used Gemini to suggest potential edge cases that could cause Smart311 to make incorrect decisions. Three scenarios were selected and tested:
+
+- A dangerous pothole report with no specific location.
+- A Spanish-language report about a fallen tree blocking traffic.
+- A report describing unusual buzzing noises and a strange smell.
+
+All three reports were flagged for human review, and none were automatically submitted. Smart311 recognized missing location information, understood the Spanish-language complaint, and identified potential safety concerns.
+
+Based on these results, the team decided to keep the current safety instructions but identified a need to improve issue categories for fallen trees and road blockages.
+
+The AI-generated suggestions, test outputs, and assessment are included in [Smart311_PrototypeFinal.ipynb](Smart311_PrototypeFinal.ipynb).
+
 ## Oversight and Tradeoff
 
 Smart311 is intended to assist people rather than automatically make official city decisions. A human should review unclear reports, potentially incorrect classifications, and urgency assessments before any action is taken. Incorrect AI output could delay handling a city issue or send it to the wrong department.
@@ -54,7 +68,7 @@ To reduce these risks, Smart311 uses validation rules alongside Gemini's predict
 
 ## Project Status
 
-The team has completed the initial research, sample complaint datasets, and Smart311 Gemini API prototype. The updated Colab notebook includes text and image analysis, structured data extraction, department routing, safety validation, and a successful saved final integration retest. The notebook and supporting research files have been uploaded to GitHub. Additional testing and presentation preparation are being finalized before submission.
+The team has completed the research, sample complaint datasets, Gemini API prototype, safety validation, and additional AI-generated edge-case testing. All three additional edge cases were flagged for human review, and no reports were automatically submitted. The final notebook and supporting research files are available in this repository. The team is finalizing the presentation and preparing for submission.
 
 ## AI Assistance Disclosure
 
